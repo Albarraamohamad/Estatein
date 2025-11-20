@@ -185,7 +185,7 @@ const Properties2 = () => {
   return (
     <motion.div
       ref={containerRef}
-      className="bg-[#121212] text-white max-w-7xl mx-auto mt-5 p-3 rounded-md relative"
+      className="bg-[#121212] text-white max-w-7xl mx-auto mt-5 px-3 sm:px-10 rounded-md relative"
       variants={containerVariants}
       initial="hidden"
       animate={isContainerInView ? "visible" : "hidden"}
