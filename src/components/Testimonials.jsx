@@ -6,6 +6,7 @@ import img2 from "/src/assets/man2.jpg";
 import img3 from "/src/assets/man3.jpg";
 import img4 from "/src/assets/man4.jpeg";
 import img5 from "/src/assets/man5.jpg";
+import icon from '/src/assets/Abstract Design.png'
 import { GoNorthStar } from "react-icons/go";
 
 const Testimonials = () => {
@@ -72,6 +73,7 @@ const Testimonials = () => {
     <div className="bg-[#121212] text-white ">
         <div className="py-4 px-4 sm:py-6 sm:px-6 md:py-8 md:px-8 lg:py-10 lg:px-10 max-w-7xl mx-auto">
     <div className=" lg:text-left">
+      <img src={icon} alt="" className="mb-5" />
         <h1 className="h1 text-2xl sm:text-3xl md:text-4xl lg:text-4xl mb-1">What Our Clients Say</h1>
         <p className="text-sm sm:text-base md:text-base lg:text-base text-gray-400 leading-relaxed">
             Read the success stories and heartfelt testimonials from our valued clients. Discover why they chose Estatein for their real estate needs.
