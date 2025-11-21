@@ -113,7 +113,7 @@ const Hero = () => {
   return (
     <div className="">
       <motion.section
-        className="bg-[#141414] text-white h1 flex flex-col lg:flex-row items-center gap-10 lg:gap-20 overflow-x-hidden px-3 sm:p-0"
+        className="bg-[#141414] overflow-y-hidden text-white h1 flex flex-col lg:flex-row items-center gap-10 lg:gap-20 overflow-x-hidden px-3 sm:p-0"
         variants={containerVariants}
         initial="hidden"
         animate="visible"
